@@ -1,1 +1,1 @@
-# Milled Rice Quality Grading using YOLOv8n-Seg
+# Milled Rice Quality Grading using YOLOv26n-Seg
